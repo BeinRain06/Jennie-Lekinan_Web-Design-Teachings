@@ -76,16 +76,6 @@ Her advice is to do **the messaging** work first, then let the design either ste
 
 <br>
 
-5. A website's first job is to sell the product or service, not to make the business look cool.
-
-<br>
-
-5. A website's first job is to sell the product or service, not to make the business look cool.
-
-<br>
-
-5. A website's first job is to sell the product or service, not to make the business look cool.
-
 
 <br>
 
@@ -123,13 +113,13 @@ Her advice is to do **the messaging** work first, then let the design either ste
 
 <br>
 
-### IV/ CHAPTERS
+### IV/ MAIN IDEAS
 
 > 1. AI did not create a new problem; it accelerated the long-running templatization of web design, so flashy design is no longer a differentiator.
 
 <br>
 
-2. A website's core purpose is to sell a product or service by making visitors feel understood, not to look impressive.
+> 2. A website's core purpose is to sell a product or service by making visitors feel understood, not to look impressive.
 
 <br>
 
@@ -137,7 +127,7 @@ Her advice is to do **the messaging** work first, then let the design either ste
 
 <br>
 
-4. Design should serve the story, either by stepping back or by reinforcing a concept, and generic AI-looking design can erode trust in the business.
+> 4. Design should serve the story, either by stepping back or by reinforcing a concept, and generic AI-looking design can erode trust in the business.
 
 <br>
 
@@ -146,6 +136,7 @@ Her advice is to do **the messaging** work first, then let the design either ste
 ### IV/ TRANSCRIPTIONS
 
 [00:00:00] The new era of web design has just begun and most people don't actually understand what it is. Right now most web designers and most people that are you know trying to get a website actually made are still doing it the old way. They are still paying for the look. They're still building a site that looks great but that does not actually get them any calls or sell their product. They're just doing it faster with AI. Here's where they're really going wrong. It's not that AI changed because honestly in my opinion it didn't. It just sped up something that was already happening.
+
 [00:00:30] Web design has already reset three times and the fourth reset, the one that's coming now, has very little to do with how the website gets built and it doesn't really have that much to do with AI either. I'm Jenny Lakenan and I've built over 160 websites and I keep over 100 of them running today so I have watched this industry change in real time. In this video I'm going to walk you through the three times that web design has already reset, what the fourth reset actually is, and what I would do if I were building a website today.
 
 <br>
