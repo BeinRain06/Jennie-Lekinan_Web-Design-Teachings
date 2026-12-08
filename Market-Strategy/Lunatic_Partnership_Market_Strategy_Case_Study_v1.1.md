@@ -1,0 +1,416 @@
+# From Creative Product to Market Strategy
+
+## Lunatic Partnership --- A living case study and transferable market research handbook
+
+**Version:** 1.1 \| **Date:** 8 December 2026 \| **Status:** Discovery audited; first competitor assessed; further validation pending.
+
+## 1. Purpose and how to use this document
+
+This is a learning record, not a promise of commercial success. It documents how to turn an original product into a clear market offer, investigate demand, make evidence-based decisions, launch, and learn from results. Read each stage before executing it; record evidence and decisions afterward. Keep earlier decisions visible even when later evidence changes them.
+
+The four recurring questions are: What are we doing? Why does it matter? How do we execute it? What did we learn that transfers to another field?
+
+### Evidence discipline
+
+-   **Approved:** a decision explicitly accepted by the creator.
+-   **Proposed:** a recommendation awaiting approval or validation.
+-   **Observed:** a dated fact supported by a source.
+-   **Hypothesis:** an explanation or opportunity to test.
+-   **Unknown:** information not available or not yet checked.
+
+Never confuse a persuasive idea with demonstrated demand. Separate product quality, customer perception, visibility and profitability. Research reduces uncertainty; it does not eliminate it.
+
+## 2. The case: product and constraints
+
+Lunatic Partnership is a paperback adult coloring book by NGOUEND GERARD, containing 35 original wordless black-and-white illustrations of amusing animal--animal and animal--human encounters. Its expressive faces, gestures and unusual situations invite personal interpretation. The proposed interior uses single-sided illustrations with blank reverses, landscape trim 8.25 × 6 inches, bleed, and 76 interior pages (pending final assembly). Covers are separate from interior page count. The approved front depicts a monkey and elephant shaking hands in a forest; the approved back is Version 6 in Lime Foliage (#B5CF45), with dark teal (#164C48) typography and six original illustration previews. The HD images are prepared, but the full-wrap PDF and physical proof are pending. Upscaling the front does not create new original detail.
+
+Working list price: US\$12.99, not yet validated. Proposed primary research marketplace: Amazon.com, English-language paperback. UK and Canada can be investigated later. Minimize advertising during the first three to six months. A separate colored Kindle edition, A World Gone Wild, is a future application of the methodology, not a direct substitute for this paperback.
+
+## 3. Stage 0 --- Establish the strategic foundation (approved)
+
+### Method
+
+Define the product category, audience, problem or desire, distinctive experience, emotional outcome and credible proof. A product category makes an offer recognizable; differentiation makes it worth choosing. A positioning statement is an internal decision tool, not necessarily public copy.
+
+### Application
+
+  ---------------------------------------------------------------------------------------------------------------------------
+  Element                             Decision
+  ----------------------------------- ---------------------------------------------------------------------------------------
+  Commercial category                 Humorous adult coloring book
+
+  Attraction                          Humor
+
+  Differentiation                     Expressive, wordless sketches and unexpected encounters
+
+  Experience                          Observe, interpret, imagine and color
+
+  Emotional reward                    Joy and the simple pleasure of smiling
+
+  Primary audience                    Adults who enjoy coloring, humor, animals and art
+
+  Secondary audience                  Art enthusiasts, creative leisure seekers, gift buyers; older teens where appropriate
+
+  Personality                         Warm, playful, imaginative, unconventional
+
+  Brand expression                    Observe. Imagine. Color. Smile.
+  ---------------------------------------------------------------------------------------------------------------------------
+
+**Positioning statement:** Lunatic Partnership is a humorous adult coloring book that brings together expressive animal and human characters in unexpected, wordless encounters, inviting readers to observe, imagine, color and rediscover the simple pleasure of smiling.
+
+Coloring is the activity. Humor is the attraction. Imagination is the experience. Smiling is the emotional reward.
+
+### What we rejected and why
+
+The initial listing attempted to sell coloring, reflection, resilience and personal empowerment equally. This weakened product clarity. We retained the deeper philosophy in the artist identity and note rather than leading with personal development. We removed the AI-revolution argument from the sales copy while retaining its underlying invitation to enjoy one's own company. We prioritized adults instead of marketing equally to all ages. We rejected the later, more formal description in favor of the warmer first revision, at the creator's explicit preference. We retained the brand expression separately rather than forcing it into the description.
+
+### Transferable lesson
+
+Do not confuse the creator's motivation with the customer's reason to buy. Translate the motivation into a relevant experience. Preserve authentic voice while improving clarity. In web design, for example, the technical service is the category; the visitor experience and business outcome can be the differentiation.
+
+### Approved Amazon description (first revision)
+
+**35 amusing encounters featuring animals and humans, each with a reason to smile.**
+
+What happens when animals find themselves in the most unexpected situations, behave a little like humans, or share unusual moments with one another?
+
+*Lunatic Partnership* is a humorous adult coloring book featuring 35 original illustrations that bring together expressive characters, unlikely encounters and playful situations.
+
+Each illustration tells its own story without a single word, leaving you free to interpret the characters' expressions, imagine what is happening and bring their world to life through color.
+
+Created in an authentic, expressive sketch style, this collection invites you to slow down, enjoy your own company and rediscover the pleasure of imagination and laughter.
+
+**Inside this coloring book, you will discover:**
+
+-   35 original black-and-white illustrations featuring animals and humans in amusing situations.
+-   Wordless scenes that encourage imagination and personal interpretation.
+-   An expressive artistic sketch style with distinctive characters and facial expressions.
+-   Single-sided illustrations with blank reverse pages.
+-   A landscape format of 8.25 × 6 inches.
+-   An Artist's Note and interactive pages to extend your experience beyond coloring.
+
+Whether you are an animal lover, an art enthusiast or simply someone looking for an enjoyable creative escape, *Lunatic Partnership* offers a refreshing departure from conventional coloring books.
+
+A thoughtful gift for birthdays, holidays, Christmas or simply to brighten someone's day.
+
+**Take a moment for yourself. Pick up your colors. Give your imagination a reason to smile.**
+
+### Approved author biography (first revision)
+
+NGOUEND GERARD is a web designer, digital strategist and passionate artist with a love for illustration, poetry and music that transcends time.
+
+His creative work explores imagination, humor, human emotions and the extraordinary possibilities hidden within ordinary life.
+
+Through his artistic and professional endeavors, he seeks to inspire people to recognize their potential, overcome self-imposed limitations and embrace life with creativity, courage and resilience.
+
+With Lunatic Partnership, he invites readers into a playful universe where unexpected encounters become simple reasons to smile.
+
+Use the biography for Author Central. The approved copy remains subject to factual verification against the finished book and current platform rules; approval is not evidence of conversion performance.
+
+## 4. Stage 1 --- Define the competitive environment
+
+**Status:** Next research session; proposed scope.
+
+A direct competitor satisfies a similar customer desire with a similar product. An indirect competitor satisfies the same desire differently. A market reference establishes broader expectations even if it does not directly compete.
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  Group                                          Target Selection criteria
+  ------------------------ ---------------------------- ----------------------------------------------------------------------------------------
+  A --- Direct                                       10 Humorous adult animal coloring books, unconventional situations, expressive characters
+
+  B --- Indirect                                     10 Surreal, whimsical, imaginative or artistically distinctive adult coloring books
+
+  C --- Market reference                              5 Established adult coloring books with recognizable presentation and visibility
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+
+Start with Amazon.com paperback listings. Include newer and independent titles as well as established ones. Deduplicate editions and ASINs. Record why each book belongs to its group. If fewer than ten genuinely direct matches exist, report that rather than padding the sample. Absence of accessible matches does not prove an empty niche.
+
+**Output:** sourced shortlist of approximately 25 books, with first session focused on Group A. **Decision gate:** confirm relevance and coverage before drawing market conclusions.
+
+**Transfer:** For any industry, compare direct substitutes, alternative ways of satisfying the need, and category leaders. Do not compare solely by popularity.
+
+## 5. Stage 2 --- Investigate customer search behavior
+
+Search is the bridge between customer intent and product visibility. A phrase that describes a product accurately is not necessarily a phrase customers use.
+
+Initial hypotheses: funny adult coloring book; funny animal coloring book for adults; humorous coloring books for adults; weird animal coloring book; whimsical animal coloring book; surreal coloring book for adults; animal sketch coloring book; unique adult coloring book.
+
+For each query, record date, marketplace, exact phrase, available autocomplete suggestions, organic results, sponsored results separately, recurring title/description language and result relevance. Where possible inspect the first 10--20 organic results consistently. Record access limitations and personalization effects. Expand to roughly 30--50 candidate phrases based on observed language. Classify intent (product, style, audience, gift, benefit). Autocomplete and result visibility are signals, not measured search volume; result counts are not reliable measures of competition.
+
+  -------------------------------------------------------------------------------------------------------------------------------
+  Query     Date/market   Suggestions   Relevant organic results   Sponsored observations   Intent   Evidence link   Confidence
+  --------- ------------- ------------- -------------------------- ------------------------ -------- --------------- ------------
+  Pending                                                                                                            
+
+  -------------------------------------------------------------------------------------------------------------------------------
+
+**Decision gate:** identify relevant query clusters and evidence gaps, not final keywords yet. **Transfer:** use the vocabulary customers actually use in any market, rather than relying on internal industry terminology.
+
+## 6. Stage 3 --- Build the competitor database
+
+Use a spreadsheet as the working evidence database; this Markdown file records methodology, findings and decisions. Each row represents one paperback edition. Capture comparable data in the same marketplace and currency, ideally on the same date.
+
+Required fields: group; title/subtitle; author/publisher; ASIN; URL; observation date; publication date; price (list versus displayed offer); illustration count; interior page count; dimensions; Books Best Sellers Rank (BSR); category ranks and names; rating; review count; cover observations; description positioning; interior preview observations; A+ Content; source; missing data; relevance rationale.
+
+Do not infer illustration count from page count. Mark inaccessible data as unknown. Separate shipping/import charges from list price. Distinguish observed facts from editorial judgments.
+
+### Interpreting BSR
+
+Lower numerical rank generally indicates stronger relative sales activity in the same ranking context. Compare Books BSR with Books BSR, not a narrow category rank. Rank fluctuates and is not exact sales volume. Record repeat snapshots when feasible; do not invent revenue or monthly sales estimates. Review count is cumulative social proof, not current sales. Publication age matters.
+
+**Decision gate:** enough comparable observations to identify patterns, with missing fields disclosed. **Transfer:** build a repeatable evidence schema rather than collecting anecdotes.
+
+## 7. Stage 4 --- Customer review research
+
+Study approximately 10 relevant competitors and aim for 10--20 substantive reviews per title where accessible. Include positive, moderate and negative reviews, and recent as well as older feedback. This is a qualitative sample, not a statistically representative survey.
+
+Code purchase motivation, humor, originality, character expression, complexity, repetition, paper/printing, single-sided layout, dimensions, gift suitability, value, description accuracy and repeat purchase intent. Record rating/date, product edition where known, source link, short paraphrase, theme, sentiment and implication. Avoid counting duplicated reviews or treating one complaint as a market-wide pattern.
+
+  -----------------------------------------------------------------------------------------------------
+  Theme       Evidence count / sample   Books represented   Customer need   Our response   Confidence
+  ----------- ------------------------- ------------------- --------------- -------------- ------------
+  Pending                                                                                  
+
+  -----------------------------------------------------------------------------------------------------
+
+Hypothetical examples (not findings): complaints about repetitive images might support emphasizing distinct scenes; double-sided printing complaints might support our single-sided feature; appreciation of funny expressions might support humor-led copy. Paper complaints do not justify promising marker-proof paper without testing.
+
+**Decision gate:** identify repeated needs and distinguish those already addressed from those requiring product changes. **Transfer:** customer language and frustrations reveal opportunities that competitor features alone cannot reveal.
+
+## 8. Stage 5 --- Visual and commercial comparison
+
+Evaluate our book and relevant competitors consistently. Proposed editorial weights (not Amazon ranking factors):
+
+  Criterion                           Weight
+  --------------------------------- --------
+  Niche relevance                        20%
+  Artistic differentiation               20%
+  Cover attractiveness                   15%
+  Customer satisfaction                  15%
+  Perceived value for money              15%
+  Listing copywriting                    10%
+  Additional product presentation         5%
+
+Score each criterion from 1--5 with written evidence: 1 weak, 3 adequate, 5 strong. Weighted score = sum(weight × score / 5). Do not assign customer satisfaction to an unpublished book; mark it unavailable and report comparable partial scores separately. Do not hide missing data behind a total. Assess covers at thumbnail and full size, readability, genre recognition, hierarchy, visual originality and preview consistency. Compare the compact landscape format against customer expectations rather than assuming it is an advantage.
+
+Produce a strengths/weaknesses/opportunities/threats synthesis. A gap is commercially useful only if customers care, the product can satisfy it, and buyers can discover and recognize the value.
+
+**Decision gate:** evidence-backed competitive advantages and weaknesses, with recommended actions. **Transfer:** score your own offer as severely as alternatives; use a rubric to expose bias, not to manufacture certainty.
+
+## 9. Stage 6 --- Translate evidence into commercial decisions
+
+### Keywords
+
+Evaluate candidate phrases for product relevance, apparent interest, result competition, purchase intent and positioning fit. Use a 1--5 editorial score with rationale and confidence; relevance is a gate, not something that high apparent demand can override. Select up to seven KDP keyword entries, avoiding misleading terms, competitor names and unnecessary metadata repetition. Check current KDP rules and field limits before submission. Record alternatives and why they were rejected. No exact search-volume claims without reliable data.
+
+### Categories
+
+Inspect competitor categories and the actual KDP category selector for the intended marketplace and format. Choose up to three accurate categories, balancing relevance and discoverability. Do not choose unrelated categories to obtain badges. Record exact paths and date checked. Category availability can change.
+
+### Price and unit economics
+
+Compare direct and indirect competitor prices, page and illustration counts, format, quality and perceived value. Use medians and ranges for comparable products, not an average of unrelated editions. Verify current printing cost and royalty thresholds using KDP tools. Formula: royalty per copy = applicable royalty rate × list price − printing cost (subject to marketplace rules). Illustrative only: \$12.99 × 60% − \$3.00 = \$4.794, approximately \$4.79; neither rate nor cost is confirmed for this book. At 50% the same assumptions give about \$3.50. Include applicable taxes, advertising and other expenses separately. Shipping and import fees vary by customer and are not part of the stated list price.
+
+Test whether \$12.99 is defensible; do not automatically undercut competitors. Document price options, expected trade-offs, break-even economics and the final rationale. A high royalty per copy does not guarantee higher total profit.
+
+**Decision gate:** approve keywords, categories and price after research and platform verification. **Transfer:** turn observations into explicit choices; quantify economics before scaling acquisition.
+
+## 10. Stage 7 --- Organic discoverability, launch and learning
+
+Proposed execution plan, to be refined after research:
+
+-   Before launch: confirm manuscript and cover specifications; order and inspect a physical proof; check title, subtitle, author, metadata and rights; prepare Author Central and eligible A+ Content; show representative artwork honestly; confirm description claims.
+-   Month 1: establish baseline visibility and orders; share selected artwork and the book's story through appropriate existing channels; use the approved brand expression where natural; avoid incentivized reviews or misleading claims.
+-   Months 2--3: review results, identify weak search relevance or presentation, test one meaningful change at a time where practical; document dates and confounding factors. Do not treat a rank change as proof of causation.
+-   Months 4--6: review whether organic traction justifies continued effort or a small controlled advertising test. Set a budget and stop criteria before spending; advertising is optional, not assumed.
+
+Track orders, royalties, costs, net contribution, dated search visibility snapshots, review themes and external promotional activity. Amazon may not expose organic impressions, click-through or conversion rates to the author; mark unavailable metrics rather than inventing them. If advertising is used, track its available metrics separately. No guaranteed sales target is established yet.
+
+A useful diagnostic sequence: low visibility suggests investigating discoverability; visibility without purchases may suggest offer/presentation issues, but without traffic data this remains a hypothesis; purchases with recurring complaints suggest product or expectation mismatch. Change the smallest relevant variable, observe, and reassess.
+
+**Decision gate:** launch readiness, then periodic continue/change/stop decisions. **Transfer:** treat marketing as a feedback loop, not a one-time campaign.
+
+## 11. Deliverables and current roadmap
+
+  -------------------------------------------------------------------------------------------------------
+  Deliverable                                       Status
+  ------------------------------------------------- -----------------------------------------------------
+  Product identity, covers, positioning             Approved design direction; print validation pending
+
+  Amazon description and author biography           Approved first revisions
+
+  Direct competitor shortlist                       Next session
+
+  Indirect and reference shortlist                  Pending
+
+  Search evidence and competitor spreadsheet        Pending
+
+  Review analysis and competitive assessment        Pending
+
+  Seven keyword fields and up to three categories   Pending
+
+  Price and royalty recommendation                  Pending
+
+  Final interior PDF, full-wrap PDF, proof          Pending
+
+  Organic launch plan and monitoring                Proposed; refine after research
+
+  Final research synthesis                          Pending
+  -------------------------------------------------------------------------------------------------------
+
+## 12. Living decision log
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  ID                Decision                                                            Reason                                                       Status / revisit trigger
+  ----------------- ------------------------------------------------------------------- ------------------------------------------------------------ -----------------------------------------------
+  D01               Humorous adult coloring book with imaginative artistic experience   Clear category plus distinctive experience                   Approved; revisit only with strong evidence
+
+  D02               Observe. Imagine. Color. Smile.                                     Captures experience                                          Approved for promotional identity
+
+  D03               Lime Foliage back cover V6                                          Creator preference                                           Approved; proof check pending
+
+  D04               Retain first corrected description                                  Warmer and less formal than later revision                   Approved; factual/platform check pending
+
+  D05               Retain first revised biography                                      Preserves broader creative identity                          Approved
+
+  D06               \$12.99                                                             Initial proposed price                                       Unvalidated; revisit after economics research
+
+  D07               76 interior pages                                                   Proposed layout: 35 art + 35 reverse + 6 other/blank pages   Pending assembly
+
+  D08               Amazon.com, 10 direct + 10 indirect + 5 references                  Comparable English-language starting market                  Proposed research design
+
+  D09               Minimal advertising first 3--6 months                               Organic-first constraint                                     Working strategy; review after launch
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## 13. Repeatable session record (copy for every milestone)
+
+### Session \[number\] --- \[stage/title\]
+
+-   Date and version:
+-   Research question and decision needed:
+-   Prior assumptions:
+-   Method, scope and selection criteria:
+-   Sources (URL, date, marketplace, edition):
+-   Observed facts:
+-   Missing or inaccessible information:
+-   Interpretation and alternative explanations:
+-   Options considered and trade-offs:
+-   Decision and approval status:
+-   Why we chose it / why alternatives were rejected:
+-   Confidence and evidence that would change the decision:
+-   Actions, owner and completion criteria:
+-   Transferable lesson:
+-   Next session:
+
+Keep raw evidence separate from conclusions. Append the session, update the roadmap and decision log, increment version (1.1, 1.2, etc.), and preserve prior copies. If an earlier decision changes, mark it superseded and explain why. Updates occur during our subsequent working sessions, not automatically in the background.
+
+## 14. General-purpose market strategy framework
+
+1.  Define the offer and customer desire.
+2.  Map direct competitors, substitutes and reference leaders.
+3.  Discover customer vocabulary and buying intent.
+4.  Collect comparable evidence systematically.
+5.  Listen to customers and identify recurring unmet needs.
+6.  Evaluate differentiation, presentation and economics.
+7.  Choose distribution, discoverability and pricing based on evidence.
+8.  Launch with a measurable plan; learn and iterate.
+
+For a service business, substitute leads, qualified inquiries, conversion and delivery costs for book orders and printing costs. For a food brand, substitute menu/portion comparisons, customer feedback, local discovery and ingredient/delivery costs. For a digital product, compare features, onboarding, pricing, retention and support. The platform-specific tools change; the reasoning process remains.
+
+## 15. Reference starting points and limitations
+
+Official resources to consult and verify during the relevant research sessions (not freshly checked for this baseline document):
+
+-   KDP keyword guidance: https://kdp.amazon.com/en_US/help/topic/G201298500
+-   KDP categories: https://kdp.amazon.com/en_US/help/topic/G200652170
+-   KDP book description: https://kdp.amazon.com/en_US/help/topic/G201189630
+-   KDP cover calculator: https://kdp.amazon.com/cover-calculator
+-   Author Central: https://author.amazon.com/
+
+This baseline consolidates our discussion; it contains no newly collected competitor data. Exact sales and search volumes may be unavailable, search results may be personalized, and previews/reviews may be inaccessible. Request screenshots where necessary. Do not purchase research software before establishing a genuine need. No method guarantees a successful launch.
+
+## 16. Next session --- Direct competitor identification
+
+Question: What products genuinely compete with Lunatic Partnership for the attention and purchase of adult coloring book customers on Amazon.com?
+
+Start with the humor/animal search phrases, identify up to ten relevant paperback editions, verify links and available fields, explain inclusion, and identify preliminary similarities and differences. Document inaccessible data. Do not finalize keywords, price or categories on the basis of this first session alone. Review the findings together, then update this case study to version 1.1.
+
+## Version history
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Version                 Date                    Change
+  ----------------------- ----------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------
+  1.0                     2026-12-05              Consolidated approved creative decisions, proposed research methodology, launch framework and reusable session template. No market research executed yet.
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+## 17. Research update — discovery and first competitor (8 December 2026)
+
+This update supersedes the next-session instructions in section 16; earlier sections remain as the historical baseline. Approved creative decisions, description and author biography remain unchanged.
+
+### Discovery audit
+
+Raw sources: `Market-Analysis-Lunatic-Partnership-List-A-Competitor.md` and `Market-Analysis-Lunatic-Partnership-List-B-Customer.md`. Preserve both unchanged. List A contains 21 entries (8 direct, 8 indirect, 5 references), 20 unique ASINs. List B contains 9 entries, 6 unique ASINs. One shared ASIN (Absolute Absurdity) yields 25 unique candidates overall, not 25 validated competitors. Funny Crimes occurs twice in A; Animal Mullet occurs three times and Silly Crimes twice in B. Reused URLs do not independently prove repeat search appearances. All candidates were recorded as independently published; diversify later. Sponsored placements and inconsistent observation depths prevent robust organic relevance comparisons. Spiral-bound editions are not directly comparable on paperback economics.
+
+| Search expression | Retained entries | Reported observation |
+|---|---:|---|
+| Funny adult coloring book | 1 | Broad: flowers, plants, cozy homes, cats; six pages examined |
+| Funny animal coloring book for adults | 4 | Animal activities, clothing, swearing; one page |
+| Humorous coloring books for adults | 2 | Broad results and many sponsored placements |
+| Animals doing human things coloring book | 1 | Work, travel, cooking, gym; conceptually promising |
+| Weird animal coloring book | 0 | Strange forms rather than encounters |
+| Whimsical animal coloring book | 0 | Cozy, friendly and children's adventures |
+| Surreal coloring book for adults | 1 | Psychedelic and supernatural themes |
+| Unique adult coloring book | 0 | Nature, landscapes, mythical settings |
+
+For future searches use a consistent first 20 organic results, record marketplace/date, exact query, autocomplete and placement, and count direct/indirect/other separately. No quota of retained books. Search relevance is not search demand. Difficulty finding similar products is not evidence of unmet demand.
+
+### Revised research method
+
+Assess the existing 25 before collecting more. Start with five contrasting candidates: Funny Crimes, Absolute Absurdity, Grumpy Animals, Beautifully Bizarre, Cozy Country. Examine one at a time. Five levels: identity, commercial data, visual/artistic evidence, communication, competitive assessment. Proposed proximity weights: subject 20, emotion 25, experience 25, art 20, commercial 10. Scores are editorial heuristics, not market measurements. Keep curiosity-generating potential qualitative. Later fill sample gaps; investigate 10–20 substantive reviews per relevant book where available; study adjacent cartoon, wordless, artistic coloring and gift markets separately; test purchasing-intention vocabulary; validate categories and costs; test presentation with 10–15 potential readers without leading them; monitor actual postlaunch evidence. These are proposed steps, not completed research.
+
+### Competitor 001 — Funny Crimes, Liora Hue
+
+Sources: creator's five complete observations; supplied Amazon screenshots `Funny-crimes-01.png`, `Funny-crimes-02.png`, `Funny-crimes-03.webp` (back-cover previews, 266 × 266 pixels). Snapshot supplied 8 December 2026, Amazon.com, delivery setting New Rochelle 10801. No independent live listing verification is claimed here.
+
+| Field | Observed listing information |
+|---|---|
+| ASIN / URL | B0FGWHX3GS — https://www.amazon.com/dp/B0FGWHX3GS |
+| ISBN-13 | 979-8290872698 |
+| Publisher | Independently published |
+| Publication date | July 4, 2025 |
+| Format / language | Paperback / English |
+| Price | USD 9.99 |
+| Print length | 100 pages |
+| Dimensions | 8.5 × 0.23 × 8.5 inches |
+| Weight | 6.7 ounces |
+| Coloring pages | 40, according to seller |
+| Printing | Single-sided, according to seller |
+| Rating | 4.4/5 from 26 ratings (not necessarily 26 written reviews) |
+| Books BSR | 65,270 |
+| Category ranks | Parody 174; Humorous Coloring Books for Grown-Ups 289; Humor About Law & Crime 300 |
+
+Rank is a fluctuating relative snapshot, not exact sales, profit, advertising spend or historical trend. Rating is not a verified measure of every buyer's satisfaction. Category availability in KDP remains unverified.
+
+**Creator observations:** The apparent arrest of a cat by a masked dog attracts attention. The dog looks more suspicious than the cat, and a wanted poster depicts the dog. The creator sees similarity in impossible animal interactions, difference in cute calm expressions, and purchase curiosity about the kinds of crimes inside. These observations are one person's response, not customer survey evidence.
+
+**Visual assessment:** The cover supports the creator's interpretation of role reversal and layered visual storytelling. The wanted poster provides a contextual clue. The short title is clear and prominent. Small details may disappear at thumbnail size. The back cover displays four framed preview panels, with rounded characters and contextual scenes; limited resolution prevents detailed interior assessment. No physical print or full interior has been inspected. The competitor combines cozy art and crime-themed irony; Lunatic Partnership uses expressive sketches and varied unexpected relationships. Neither style is inherently commercially superior.
+
+**Communication:** The full listing title combines identity, category, theme, subjects and stress-relief benefit. Description uses a short hook, concept, benefits, specifications, accessibility and invitation. Concise and consistent, but generic relaxation promises and limited emphasis on visual interpretation. The crime theme offers a specific curiosity question; our diverse encounters offer unpredictability but require clear communication. Preserve approved description and cover strategy pending broader evidence.
+
+**Price comparison:** Funny Crimes $9.99, 40 illustrations, 100 pages, 72.25 square inches per page; Lunatic Partnership proposed $12.99, 35 illustrations, 76 planned pages, 49.5 square inches per page. Our proposed price is 30.0% higher, illustration count 12.5% lower, page area 31.5% smaller, price per illustration 48.6% higher (unrounded inputs). These are quantitative proxies, not measures of artistic value or willingness to pay. Do not change price on one observation; compare the broader sample, printing costs and buyer perceptions.
+
+**Category lead:** Humorous Coloring Books for Grown-Ups merits KDP verification. Parody and Law & Crime are not automatically appropriate for our book. Displayed ranks do not establish selectable KDP categories.
+
+**Decision:** RETAIN as direct competitor; provisional score revised 77 to 81/100: subject 17/20, emotional 22/25, experiential 22/25, artistic 12/20, commercial 8/10. Increase reflects visible contextual storytelling and confirmed format/price. Subjective scores remain revisable. Evidence quality moderate; reviews, complete interior, print quality, actual sales and historical ranks unknown.
+
+**Transferable lessons:** Familiar vocabulary attracts; distinctive content convinces. Product features inform; curiosity motivates exploration. A cover can demonstrate the promised experience. Different humor mechanisms imply different customer experiences. Compare perceived value without equating quantity with quality. Validate small research cycles before scaling. Separate evidence from interpretation and do not infer demand from scarcity of similar products.
+
+**Next session:** Absolute Absurdity by Papaya Art (https://www.amazon.com/dp/B0GJT4K5FX). Repeat the five personal observation questions and collect main listing, product details and available preview screenshots. Do not collect reviews yet; retain Funny Crimes for the later review phase. Repeat for the other candidates, then fill gaps. No final price, keywords or categories decided.
+
+### Version history addendum
+
+| Version | Date | Change |
+|---|---|---|
+| 1.1 | 2026-12-08 | Preserved baseline; appended discovery audit, revised methodology and first competitor assessment. |
